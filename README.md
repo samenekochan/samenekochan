@@ -30,6 +30,5 @@
 
 > ![Discord](https://img.shields.io/badge/discord-samenekochan-5865F2?style=flat-square&logo=discord&logoColor=white)
 
-> [![Ko-Fi](https://img.shields.io/badge/ko--fi-support%20me%20on%20ko--fi!-FF5E5B?style=flat-square&logo=kofi&logoColor=white)](https://ko-fi.com/samenekochan)
-
+> [![Ko-Fi](https://img.shields.io/badge/ko--fi-support%20me%20on%20ko--fi!-FF5E5B?style=flat-square&logo=kofi&logoColor=white)](https://ko-fi.com/H2H61O908X)
 
