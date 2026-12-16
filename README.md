@@ -30,8 +30,6 @@
 ![079](https://cdn.discordapp.com/emojis/1490658281239220274.webp?size=48)<br>
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=samenekochan&layout=normal&theme=github_dark&hide_border=true&langs_count=8)<br>
 ![040](https://cdn.discordapp.com/emojis/1478309526233944074.webp?size=48)
-![040](https://cdn.discordapp.com/emojis/1478309526233944074.webp?size=48)
-![040](https://cdn.discordapp.com/emojis/1478309526233944074.webp?size=48)
 
 <sub>Contacts</sub>
 
