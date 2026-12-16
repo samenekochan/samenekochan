@@ -10,7 +10,7 @@
 ## about me
 
 <sub>Languages</sub>
-
+<!--
 > ![JavaScript](https://img.shields.io/badge/javascript-1a1a1a?style=flat-square&logo=javascript&logoColor=white)<br>
 > <sub><i>80%</i></sub>
 
@@ -25,6 +25,9 @@
 
 > ![Lua](https://img.shields.io/badge/lua-2C2D72?style=flat-square&logo=lua&logoColor=white)<br>
 > <sub><i>0%</i></sub>
+-->
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=samenekochan&layout=normal&theme=github_dark&hide_border=true&langs_count=8)
 
 <sub>Contacts</sub>
 
